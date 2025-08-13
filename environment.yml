@@ -1,0 +1,12 @@
+name: SSTNotebooks_light
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - ipykernel
+  - jupyter
+  - numpy
+  - xarray
+  - pandas
+  - matplotlib
+  - pip
